@@ -1,0 +1,11 @@
+Backend smoke test — reference result
+
+Compiled with g++ C++17 and completed all six room simulations:
+Living Room  : 100% clean, 44 cleaning steps
+Kitchen      : 100% clean, 61 cleaning steps
+Bedroom      : 100% clean, 40 cleaning steps
+Bathroom     : 100% clean, 55 cleaning steps
+Dining Room  : 100% clean, 38 cleaning steps
+Home Office  : 100% clean, 32 cleaning steps
+
+The Qt GUI was not built in the authoring environment because the Qt 6 SDK and matching OpenGL modules are not installed there.

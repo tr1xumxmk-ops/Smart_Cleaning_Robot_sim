@@ -1,0 +1,16 @@
+NOVA — Smart Cleaning Robot | Quick Start
+
+1) Extract the project into a normal writable folder.
+2) Open Qt Creator and choose Open File or Project.
+3) Select the root CMakeLists.txt.
+4) Choose a Desktop Qt 6 kit matching the compiler used by your Qt installation. Qt 6.12.1 is recommended.
+5) Ensure the Widgets, OpenGL and OpenGLWidgets modules are installed.
+6) Configure, Build and Run.
+
+Requirements: Qt 6.2+ (6.12.1 recommended), CMake 3.21+, a compatible C++17 compiler and a graphics driver supporting OpenGL 3.3 Core.
+
+Controls: Deploy Cleaning starts the mission; Pause/Resume toggles the mission state; Recharge restores the simulated battery; Reset restores the current room; mouse drag orbits the camera; mouse wheel zooms.
+
+Scope: This is a 3D software simulation, not a physical robot controller. Dirt locations are predefined. The Greedy strategy selects the highest remaining dirt patch; collision-aware path planning and physical sensors are not implemented.
+
+Authorship: ChatGPT assisted with Frontend visual design/GUI code support and report/document preparation. The team developed and is responsible for the C++ Backend in Core/. See README.md and docs/NOVA_Smart_Cleaning_Robot_Report.docx for details.
