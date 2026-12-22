@@ -1,4 +1,4 @@
-[README.md](https://github.com/user-attachments/files/36727026/README.md)# NOVA — Smart Cleaning Robot
+[README.md](https://github.com/user-attachments/files/36727026/README.md)
 
 **A 3D Room-Cleaning Simulation built with C++17, Qt 6 and OpenGL 3.3**  
 **Group:** A-G02 · **The Iraqi University** · College of Engineering · Department of Artificial Intelligence and Robotics
@@ -13,19 +13,23 @@ The following images are project design/render previews generated from the room 
 
 ### Game-inspired launcher
 
-![NOVA launcher preview](assets/menu_preview.png)
+<img width="1600" height="1000" alt="menu_preview" src="https://github.com/user-attachments/assets/4e465d63-dde2-4c70-92eb-8f0dff9a0ce0" />
+
 
 ### Mission control dashboard
 
-![NOVA dashboard preview](assets/dashboard_preview.png)
+<img width="1600" height="1000" alt="dashboard_preview" src="https://github.com/user-attachments/assets/5f2a5968-455d-45bc-95bd-ddaad468c7c4" />
+
 
 ### Six 3D room environments
 
-![Six room environments](assets/room_gallery.png)
+<img width="1800" height="810" alt="room_gallery" src="https://github.com/user-attachments/assets/88de2ce9-a53a-45b7-86e5-ecdb21172e6d" />
+
 
 ### Backend and Frontend class architecture
 
-![NOVA class architecture](docs/class_architecture.png)
+<img width="1900" height="1250" alt="class_architecture" src="https://github.com/user-attachments/assets/dd2b2db5-cfdf-404b-94ea-8cd26183ed24" />
+
 
 ## Main features
 
@@ -221,5 +225,27 @@ Reference pages:
 
 ## License
 
-No license has been assigned yet. Add a `LICENSE` file before reuse or redistribution if the team wants to publish the project under a specific open-source license.
+[UploadinMIT License
+
+Copyright (c) 2026 NOVA Smart Cleaning Robot Team (Group A-G02)
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+g NOVA_LICENSE_MIT.license…]()
+
 
